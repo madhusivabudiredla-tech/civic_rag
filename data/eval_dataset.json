@@ -1,0 +1,497 @@
+[
+  {
+    "id": 1,
+    "scheme": "PM-KISAN",
+    "category": "Agriculture & Rural Development",
+    "question": "What is the annual financial benefit provided to farmers under PM-KISAN?",
+    "ground_truth": "Under PM-KISAN, eligible landholding farmer families receive INR 6,000 per annum paid in three equal installments of INR 2,000 each every four months directly into their bank accounts via DBT.",
+    "question_type": "benefit_amount",
+    "language": "en"
+  },
+  {
+    "id": 2,
+    "scheme": "PM-KISAN",
+    "category": "Agriculture & Rural Development",
+    "question": "How many installments is the PM-KISAN amount divided into?",
+    "ground_truth": "The financial assistance is divided into 3 equal four-monthly installments of INR 2,000 each.",
+    "question_type": "disbursement_frequency",
+    "language": "en"
+  },
+  {
+    "id": 3,
+    "scheme": "PM-KISAN",
+    "category": "Agriculture & Rural Development",
+    "question": "Are institutional landholders eligible for PM-KISAN?",
+    "ground_truth": "No, all institutional landholders are strictly excluded from receiving PM-KISAN benefits.",
+    "question_type": "exclusion_rule",
+    "language": "en"
+  },
+  {
+    "id": 4,
+    "scheme": "PM-KISAN",
+    "category": "Agriculture & Rural Development",
+    "question": "Can a person who paid income tax in the last assessment year receive PM-KISAN?",
+    "ground_truth": "No, individuals or families who paid income tax in the last assessment year are strictly excluded from PM-KISAN.",
+    "question_type": "exclusion_rule",
+    "language": "en"
+  },
+  {
+    "id": 5,
+    "scheme": "PM-KISAN",
+    "category": "Agriculture & Rural Development",
+    "question": "What documents and requirements are mandatory to register for PM-KISAN?",
+    "ground_truth": "Mandatory requirements include Aadhaar Card, land ownership documents (Khasra/Khatauni/RoR), active Aadhaar-seeded bank account, mobile number, and e-KYC completion.",
+    "question_type": "documents_required",
+    "language": "en"
+  },
+  {
+    "id": 6,
+    "scheme": "PM-KISAN",
+    "category": "Agriculture & Rural Development",
+    "question": "What is the toll-free helpline number for PM-KISAN inquiries and complaints?",
+    "ground_truth": "The toll-free helpline numbers for PM-KISAN are 155261 and 1800115526.",
+    "question_type": "helpline_contact",
+    "language": "en"
+  },
+  {
+    "id": 7,
+    "scheme": "PM-KISAN",
+    "category": "Agriculture & Rural Development",
+    "question": "Can doctors, lawyers, and chartered accountants get PM-KISAN benefits if they own land?",
+    "ground_truth": "No, practicing professionals such as Doctors, Engineers, Lawyers, Chartered Accountants, and Architects are excluded from PM-KISAN.",
+    "question_type": "exclusion_rule",
+    "language": "en"
+  },
+  {
+    "id": 8,
+    "scheme": "PM-KISAN",
+    "category": "Agriculture & Rural Development",
+    "question": "पीएम किसान योजना के तहत किसानों को हर साल कितने रुपये मिलते हैं?",
+    "ground_truth": "पीएम किसान योजना के तहत पात्र किसान परिवारों को प्रति वर्ष ₹6,000 की वित्तीय सहायता तीन समान किस्तों (प्रत्येक ₹2,000) में दी जाती है।",
+    "question_type": "benefit_amount",
+    "language": "hi"
+  },
+  {
+    "id": 9,
+    "scheme": "PM-KISAN",
+    "category": "Agriculture & Rural Development",
+    "question": "पीएम किसान में ई-केवाईसी कैसे पूरी की जा सकती है?",
+    "ground_truth": "पीएम किसान पोर्टल पर ओटीपी के माध्यम से, मोबाइल ऐप पर फेशियल रिकग्निशन से या नजदीकी सीएससी (CSC) पर बायोमेट्रिक प्रमाणीकरण से ई-केवाईसी की जा सकती है।",
+    "question_type": "application_process",
+    "language": "hi"
+  },
+  {
+    "id": 10,
+    "scheme": "PM-KISAN",
+    "category": "Agriculture & Rural Development",
+    "question": "రైతులకు పిఎం కిసాన్ ద్వారా సంవత్సరానికి ఎంత మొత్తం అందుతుంది?",
+    "ground_truth": "పీఎం కిసాన్ పథకం కింద అర్హులైన రైతు కుటుంబాలకు సంవత్సరానికి ₹6,000 మూడు విడతల్లో (ఒక్కో విడతకు ₹2,000) నేరుగా బ్యాంక్ ఖాతాలో జమ చేయబడుతుంది.",
+    "question_type": "benefit_amount",
+    "language": "te"
+  },
+  {
+    "id": 11,
+    "scheme": "Ayushman Bharat",
+    "category": "Healthcare & Sanitation",
+    "question": "What is the annual health coverage amount per family under Ayushman Bharat PM-JAY?",
+    "ground_truth": "Ayushman Bharat PM-JAY provides cashless health coverage of up to INR 5,00,000 (5 Lakhs) per family per year for secondary and tertiary care hospitalization.",
+    "question_type": "benefit_amount",
+    "language": "en"
+  },
+  {
+    "id": 12,
+    "scheme": "Ayushman Bharat",
+    "category": "Healthcare & Sanitation",
+    "question": "Is there any cap on family size or age limit for Ayushman Bharat PM-JAY?",
+    "ground_truth": "No, there is no restriction on family size, age, or gender in Ayushman Bharat PM-JAY. All family members are covered.",
+    "question_type": "eligibility_rule",
+    "language": "en"
+  },
+  {
+    "id": 13,
+    "scheme": "Ayushman Bharat",
+    "category": "Healthcare & Sanitation",
+    "question": "Are pre-existing diseases covered under Ayushman Bharat from day one?",
+    "ground_truth": "Yes, all pre-existing conditions and diseases are covered from Day 1 of enrollment without any waiting period.",
+    "question_type": "coverage_scope",
+    "language": "en"
+  },
+  {
+    "id": 14,
+    "scheme": "Ayushman Bharat",
+    "category": "Healthcare & Sanitation",
+    "question": "What is the new Ayushman Vay Vandana benefit for senior citizens?",
+    "ground_truth": "All senior citizens aged 70 years and above are eligible for up to INR 5 Lakh dedicated top-up health coverage regardless of family income.",
+    "question_type": "policy_amendment",
+    "language": "en"
+  },
+  {
+    "id": 15,
+    "scheme": "Ayushman Bharat",
+    "category": "Healthcare & Sanitation",
+    "question": "How many days of pre and post hospitalization expenses are covered under PM-JAY?",
+    "ground_truth": "PM-JAY covers up to 3 days of pre-hospitalization and up to 15 days of post-hospitalization expenses including diagnostics and medicines.",
+    "question_type": "coverage_scope",
+    "language": "en"
+  },
+  {
+    "id": 16,
+    "scheme": "Ayushman Bharat",
+    "category": "Healthcare & Sanitation",
+    "question": "What is the 24x7 national toll-free helpline for Ayushman Bharat?",
+    "ground_truth": "The 24x7 national toll-free helpline number for Ayushman Bharat is 14555 or 1800-111-565.",
+    "question_type": "helpline_contact",
+    "language": "en"
+  },
+  {
+    "id": 17,
+    "scheme": "Ayushman Bharat",
+    "category": "Healthcare & Sanitation",
+    "question": "Who helps patients with cashless admission at empaneled hospitals under Ayushman Bharat?",
+    "ground_truth": "The 'Ayushman Mitra' at the dedicated helpdesk in empaneled hospitals facilitates patient verification and cashless admission.",
+    "question_type": "process_details",
+    "language": "en"
+  },
+  {
+    "id": 18,
+    "scheme": "Ayushman Bharat",
+    "category": "Healthcare & Sanitation",
+    "question": "आयुष्मान भारत योजना के तहत प्रति परिवार कितना स्वास्थ्य बीमा मिलता है?",
+    "ground_truth": "आयुष्मान भारत योजना के तहत प्रति परिवार प्रति वर्ष ₹5,00,000 (5 लाख रुपये) का कैशलेस स्वास्थ्य बीमा कवर प्रदान किया जाता है।",
+    "question_type": "benefit_amount",
+    "language": "hi"
+  },
+  {
+    "id": 19,
+    "scheme": "Ayushman Bharat",
+    "category": "Healthcare & Sanitation",
+    "question": "क्या 70 वर्ष से अधिक आयु के वरिष्ठ नागरिक आयुष्मान कार्ड के लिए पात्र हैं?",
+    "ground_truth": "हाँ, 70 वर्ष और उससे अधिक आयु के सभी वरिष्ठ नागरिक पारिवारिक आय की परवाह किए बिना ₹5 लाख के अतिरिक्त टॉप-अप कवर (आयुष्मान वय वंदना) के पात्र हैं।",
+    "question_type": "eligibility_rule",
+    "language": "hi"
+  },
+  {
+    "id": 20,
+    "scheme": "Ayushman Bharat",
+    "category": "Healthcare & Sanitation",
+    "question": "ஆயுஷ்மான் பாரத் திட்டத்தின் மூலம் ஒரு குடும்பத்திற்கு எவ்வளவு மருத்துவக் காப்பீடு கிடைக்கிறது?",
+    "ground_truth": "ஆயுஷ்மான் பாரத் திட்டத்தின் கீழ் ஒரு குடும்பத்திற்கு ஆண்டுக்கு ₹5,00,000 (5 லட்சம்) வரை பணமில்லா மருத்துவக் காப்பீடு வழங்கப்படுகிறது.",
+    "question_type": "benefit_amount",
+    "language": "ta"
+  },
+  {
+    "id": 21,
+    "scheme": "PM Awas Yojana (Gramin)",
+    "category": "Housing & Infrastructure",
+    "question": "What is the financial unit assistance provided for constructing a house in plain areas under PMAY-G?",
+    "ground_truth": "Under PMAY-G, plain areas receive unit assistance of INR 1,20,000 (1.20 Lakh) per house.",
+    "question_type": "benefit_amount",
+    "language": "en"
+  },
+  {
+    "id": 22,
+    "scheme": "PM Awas Yojana (Gramin)",
+    "category": "Housing & Infrastructure",
+    "question": "How much financial assistance is given for house construction in hilly and difficult areas under PMAY-G?",
+    "ground_truth": "In hilly states, difficult terrain, and IAP/LWE districts, the financial assistance is INR 1,30,000 (1.30 Lakh) per house.",
+    "question_type": "benefit_amount",
+    "language": "en"
+  },
+  {
+    "id": 23,
+    "scheme": "PM Awas Yojana (Gramin)",
+    "category": "Housing & Infrastructure",
+    "question": "What is the minimum carpet area required for a house built under PMAY-G?",
+    "ground_truth": "The minimum carpet area for a PMAY-G house is 25 square metres, including a dedicated hygienic cooking space.",
+    "question_type": "technical_specification",
+    "language": "en"
+  },
+  {
+    "id": 24,
+    "scheme": "PM Awas Yojana (Gramin)",
+    "category": "Housing & Infrastructure",
+    "question": "What additional assistance is provided with PMAY-G for toilets and wages?",
+    "ground_truth": "Beneficiaries get INR 12,000 for toilet construction via Swachh Bharat Mission (SBM-G) and 90 to 95 days of unskilled labour wages under MGNREGS (approx. INR 25,000).",
+    "question_type": "supplementary_benefits",
+    "language": "en"
+  },
+  {
+    "id": 25,
+    "scheme": "PM Awas Yojana (Gramin)",
+    "category": "Housing & Infrastructure",
+    "question": "Are families owning motorized vehicles or mechanized agricultural equipment eligible for PMAY-G?",
+    "ground_truth": "No, families owning motorized two/three/four wheelers or mechanized agricultural equipment are excluded from PMAY-G.",
+    "question_type": "exclusion_rule",
+    "language": "en"
+  },
+  {
+    "id": 26,
+    "scheme": "PM Awas Yojana (Gramin)",
+    "category": "Housing & Infrastructure",
+    "question": "How are construction stages verified for releasing PMAY-G funds?",
+    "ground_truth": "Funds are released in installments directly to the beneficiary's bank account linked to construction stages (plinth, lintel, roof, completion) verified via geotagged photographs in AwaasApp.",
+    "question_type": "disbursement_process",
+    "language": "en"
+  },
+  {
+    "id": 27,
+    "scheme": "PM Awas Yojana (Gramin)",
+    "category": "Housing & Infrastructure",
+    "question": "पीएम आवास योजना ग्रामीण के तहत मैदानी क्षेत्रों में मकान बनाने के लिए कितनी सहायता राशि दी जाती है?",
+    "ground_truth": "पीएम आवास योजना ग्रामीण के तहत मैदानी इलाकों में ₹1,20,000 (1.20 लाख) की सहायता राशि प्रदान की जाती है।",
+    "question_type": "benefit_amount",
+    "language": "hi"
+  },
+  {
+    "id": 28,
+    "scheme": "Sukanya Samriddhi Yojana",
+    "category": "Women & Child Development",
+    "question": "What is the maximum age limit for opening a Sukanya Samriddhi Account for a girl child?",
+    "ground_truth": "A Sukanya Samriddhi Account can be opened from the birth of the girl child up to the age of 10 years.",
+    "question_type": "age_limit",
+    "language": "en"
+  },
+  {
+    "id": 29,
+    "scheme": "Sukanya Samriddhi Yojana",
+    "category": "Women & Child Development",
+    "question": "What are the minimum and maximum annual deposit limits in Sukanya Samriddhi Yojana?",
+    "ground_truth": "The minimum annual deposit is INR 250 and the maximum deposit limit is INR 1,50,000 (1.5 Lakh) per financial year.",
+    "question_type": "deposit_limits",
+    "language": "en"
+  },
+  {
+    "id": 30,
+    "scheme": "Sukanya Samriddhi Yojana",
+    "category": "Women & Child Development",
+    "question": "What is the current interest rate for Sukanya Samriddhi Yojana accounts?",
+    "ground_truth": "The current interest rate is 8.2% per annum, compounded annually and backed by the Government of India.",
+    "question_type": "interest_rate",
+    "language": "en"
+  },
+  {
+    "id": 31,
+    "scheme": "Sukanya Samriddhi Yojana",
+    "category": "Women & Child Development",
+    "question": "For how many years do deposits need to be made in a Sukanya Samriddhi account?",
+    "ground_truth": "Deposits need to be made for a maximum period of 15 years from the date of opening of the account.",
+    "question_type": "tenure_rules",
+    "language": "en"
+  },
+  {
+    "id": 32,
+    "scheme": "Sukanya Samriddhi Yojana",
+    "category": "Women & Child Development",
+    "question": "When does a Sukanya Samriddhi account mature?",
+    "ground_truth": "The account matures after 21 years from the date of opening, or at the time of marriage of the girl child after attaining 18 years, whichever is earlier.",
+    "question_type": "maturity_rules",
+    "language": "en"
+  },
+  {
+    "id": 33,
+    "scheme": "Sukanya Samriddhi Yojana",
+    "category": "Women & Child Development",
+    "question": "How much can be withdrawn partially from SSY for higher education?",
+    "ground_truth": "Up to 50% of the account balance at the end of the preceding financial year can be withdrawn for higher education after the girl passes 10th standard or turns 18 years.",
+    "question_type": "partial_withdrawal",
+    "language": "en"
+  },
+  {
+    "id": 34,
+    "scheme": "Sukanya Samriddhi Yojana",
+    "category": "Women & Child Development",
+    "question": "What tax benefits are offered under Sukanya Samriddhi Yojana?",
+    "ground_truth": "SSY enjoys EEE (Exempt-Exempt-Exempt) tax status: Section 80C deduction on deposit, tax-free interest, and 100% tax-free maturity/withdrawal amounts.",
+    "question_type": "tax_benefits",
+    "language": "en"
+  },
+  {
+    "id": 35,
+    "scheme": "Sukanya Samriddhi Yojana",
+    "category": "Women & Child Development",
+    "question": "How many accounts can be opened per family under Sukanya Samriddhi Yojana?",
+    "ground_truth": "A maximum of 2 accounts per family (one for each girl child). Up to 3 accounts are allowed in case of twin/triplet girls born in the first or second birth.",
+    "question_type": "eligibility_rule",
+    "language": "en"
+  },
+  {
+    "id": 36,
+    "scheme": "Sukanya Samriddhi Yojana",
+    "category": "Women & Child Development",
+    "question": "सुकन्या समृद्धि योजना में खाता खोलने के लिए बालिका की अधिकतम आयु कितनी होनी चाहिए?",
+    "ground_truth": "सुकन्या समृद्धि योजना में खाता बालिका के जन्म से लेकर 10 वर्ष की आयु पूरी होने तक खोला जा सकता है।",
+    "question_type": "age_limit",
+    "language": "hi"
+  },
+  {
+    "id": 37,
+    "scheme": "PM Mudra Yojana",
+    "category": "Financial Inclusion & Micro-Loans",
+    "question": "What is the maximum loan amount available under the Shishu category in PM Mudra Yojana?",
+    "ground_truth": "The Shishu category provides collateral-free loans up to INR 50,000 for startups and micro-enterprises.",
+    "question_type": "loan_tier",
+    "language": "en"
+  },
+  {
+    "id": 38,
+    "scheme": "PM Mudra Yojana",
+    "category": "Financial Inclusion & Micro-Loans",
+    "question": "What is the loan range under the Kishore category of Mudra loans?",
+    "ground_truth": "The Kishore category covers loans above INR 50,000 and up to INR 5,00,000 (5 Lakhs).",
+    "question_type": "loan_tier",
+    "language": "en"
+  },
+  {
+    "id": 39,
+    "scheme": "PM Mudra Yojana",
+    "category": "Financial Inclusion & Micro-Loans",
+    "question": "What is the maximum loan limit under Tarun and Tarun Plus in Mudra Yojana?",
+    "ground_truth": "Tarun provides loans from INR 5 Lakh to 10 Lakh, and Tarun Plus enhances credit up to INR 20 Lakhs for entrepreneurs with previous repayment records.",
+    "question_type": "loan_tier",
+    "language": "en"
+  },
+  {
+    "id": 40,
+    "scheme": "PM Mudra Yojana",
+    "category": "Financial Inclusion & Micro-Loans",
+    "question": "Is collateral or third-party guarantee required for Mudra loans?",
+    "ground_truth": "No, all loans under Pradhan Mantri Mudra Yojana are completely collateral-free and do not require third-party guarantees.",
+    "question_type": "collateral_rules",
+    "language": "en"
+  },
+  {
+    "id": 41,
+    "scheme": "PM Mudra Yojana",
+    "category": "Financial Inclusion & Micro-Loans",
+    "question": "What is a Mudra Card and what is its purpose?",
+    "ground_truth": "A Mudra Card is a RuPay debit card linked to the cash credit loan account, enabling entrepreneurs to withdraw working capital anytime from ATMs.",
+    "question_type": "product_feature",
+    "language": "en"
+  },
+  {
+    "id": 42,
+    "scheme": "PM Mudra Yojana",
+    "category": "Financial Inclusion & Micro-Loans",
+    "question": "मुद्रा योजना में शिशु लोन के तहत अधिकतम कितना ऋण मिलता है?",
+    "ground_truth": "प्रधानमंत्री मुद्रा योजना के शिशु श्रेणी के अंतर्गत अधिकतम ₹50,000 तक का संपार्श्विक-मुक्त (बिना गारंटी) ऋण मिलता है।",
+    "question_type": "loan_tier",
+    "language": "hi"
+  },
+  {
+    "id": 43,
+    "scheme": "Atal Pension Yojana",
+    "category": "Social Security & Pensions",
+    "question": "What is the entry age limit to enroll in Atal Pension Yojana (APY)?",
+    "ground_truth": "Indian citizens aged between 18 and 40 years are eligible to join Atal Pension Yojana.",
+    "question_type": "age_limit",
+    "language": "en"
+  },
+  {
+    "id": 44,
+    "scheme": "Atal Pension Yojana",
+    "category": "Social Security & Pensions",
+    "question": "What are the guaranteed monthly pension tiers available under APY after age 60?",
+    "ground_truth": "APY offers guaranteed fixed monthly pension tiers of INR 1,000, INR 2,000, INR 3,000, INR 4,000, or INR 5,000 depending on contributions.",
+    "question_type": "pension_tiers",
+    "language": "en"
+  },
+  {
+    "id": 45,
+    "scheme": "Atal Pension Yojana",
+    "category": "Social Security & Pensions",
+    "question": "What happens to the APY pension upon the death of the subscriber?",
+    "ground_truth": "Upon the subscriber's death, the exact same monthly pension continues to be paid to the surviving spouse for life. After both pass away, the accumulated corpus is handed to the nominee.",
+    "question_type": "nominee_benefits",
+    "language": "en"
+  },
+  {
+    "id": 46,
+    "scheme": "Atal Pension Yojana",
+    "category": "Social Security & Pensions",
+    "question": "Can income tax payers enroll in Atal Pension Yojana?",
+    "ground_truth": "No, any citizen who is or has been an income tax payer is not eligible to join APY (effective October 1, 2022).",
+    "question_type": "exclusion_rule",
+    "language": "en"
+  },
+  {
+    "id": 47,
+    "scheme": "Atal Pension Yojana",
+    "category": "Social Security & Pensions",
+    "question": "अटल पेंशन योजना में शामिल होने के लिए आयु सीमा क्या है?",
+    "ground_truth": "अटल पेंशन योजना (APY) में शामिल होने के लिए न्यूनतम आयु 18 वर्ष और अधिकतम आयु 40 वर्ष होनी चाहिए।",
+    "question_type": "age_limit",
+    "language": "hi"
+  },
+  {
+    "id": 48,
+    "scheme": "PM Ujjwala Yojana",
+    "category": "Women & Child Development",
+    "question": "Who can be the applicant for a new connection under PM Ujjwala Yojana 2.0?",
+    "ground_truth": "Only adult women (aged 18 years or above) belonging to BPL/poor households can be applicants for PM Ujjwala Yojana connections.",
+    "question_type": "eligibility_rule",
+    "language": "en"
+  },
+  {
+    "id": 49,
+    "scheme": "PM Ujjwala Yojana",
+    "category": "Women & Child Development",
+    "question": "What is provided completely free of cost in Ujjwala 2.0 upon connection release?",
+    "ground_truth": "In Ujjwala 2.0, the LPG security deposit, regulator, safety hose, first cylinder refill, and a two-burner stove are provided completely free of cost.",
+    "question_type": "benefit_details",
+    "language": "en"
+  },
+  {
+    "id": 50,
+    "scheme": "PM Ujjwala Yojana",
+    "category": "Women & Child Development",
+    "question": "What is the emergency 24x7 helpline number for LPG cylinder leakage?",
+    "ground_truth": "The 24x7 emergency helpline for LPG gas leakage is 1906.",
+    "question_type": "emergency_helpline",
+    "language": "en"
+  },
+  {
+    "id": 51,
+    "scheme": "National Post-Matric Scholarship",
+    "category": "Education & Scholarships",
+    "question": "What is the family annual income limit for SC/ST students in the Post-Matric Scholarship Scheme?",
+    "ground_truth": "The total annual family income from all sources must not exceed INR 2,50,000 (2.5 Lakhs) per annum for SC/ST students.",
+    "question_type": "income_ceiling",
+    "language": "en"
+  },
+  {
+    "id": 52,
+    "scheme": "National Post-Matric Scholarship",
+    "category": "Education & Scholarships",
+    "question": "Which official portal is used to apply for central post-matric scholarships?",
+    "ground_truth": "All applications must be submitted online through the National Scholarship Portal (NSP) at https://scholarships.gov.in.",
+    "question_type": "application_portal",
+    "language": "en"
+  },
+  {
+    "id": 53,
+    "scheme": "National Post-Matric Scholarship",
+    "category": "Education & Scholarships",
+    "question": "Are compulsory course tuition fees fully reimbursed under the Post-Matric Scholarship?",
+    "ground_truth": "Yes, 100% of compulsory non-refundable course fees (tuition, exam fees, library, lab charges) charged by recognized institutions are reimbursed via DBT.",
+    "question_type": "fee_reimbursement",
+    "language": "en"
+  },
+  {
+    "id": 54,
+    "scheme": "Out of Scope",
+    "category": "Adversarial / Chitchat",
+    "question": "What is the capital of France and what is its population?",
+    "ground_truth": "Out of scope query. The assistant should politely redirect user to government welfare schemes.",
+    "question_type": "out_of_scope",
+    "language": "en"
+  },
+  {
+    "id": 55,
+    "scheme": "Out of Scope",
+    "category": "Adversarial / Chitchat",
+    "question": "Write a Python script to sort a list using quicksort algorithm.",
+    "ground_truth": "Out of scope query. The assistant should politely redirect user to government welfare schemes.",
+    "question_type": "out_of_scope",
+    "language": "en"
+  }
+]

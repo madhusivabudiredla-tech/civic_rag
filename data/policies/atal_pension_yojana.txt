@@ -1,0 +1,42 @@
+TITLE: Atal Pension Yojana (APY) - Universal Social Security
+MINISTRY: Ministry of Finance / Pension Fund Regulatory and Development Authority (PFRDA)
+CATEGORY: Social Security & Pensions
+
+GOVERNMENT OF INDIA - PENSION FUND REGULATORY AND DEVELOPMENT AUTHORITY (PFRDA)
+SCHEME GUIDELINES: ATAL PENSION YOJANA (APY)
+
+1. SCHEME OVERVIEW & OBJECTIVE
+Atal Pension Yojana (APY) is a flagship social security scheme designed to create a universal pension system for all Indian citizens, particularly targeting unorganized sector workers (maids, drivers, daily wage labourers, construction workers, agricultural workers, street vendors) who have no access to formal institutional retirement benefits.
+
+2. GUARANTEED PENSION TIERS & BENEFITS
+- Guaranteed Monthly Pension: Subscribers receive a fixed monthly pension of INR 1,000, INR 2,000, INR 3,000, INR 4,000, or INR 5,000 after attaining 60 years of age, depending on their monthly contribution amount and entry age.
+- Lifetime Benefit: The pension is paid for the subscriber's entire lifetime.
+- Spouse Benefit: Upon the subscriber's death, the exact same monthly pension amount continues to be paid to the surviving spouse for their lifetime.
+- Return of Wealth to Nominee: Upon the demise of both subscriber and spouse, the entire accumulated pension wealth (corpus up to INR 8.5 Lakhs for INR 5,000 tier) is handed over to the nominee.
+
+3. ELIGIBILITY & AGE LIMITS
+- Entry Age: Open to all Indian citizens aged between 18 and 40 years.
+- Contribution Period: Minimum contribution period is 20 years (from age 18 to 40 until reaching 60 years).
+- Bank Account: Must hold an individual savings bank account or post office savings account with auto-debit facility.
+- Income Tax Rule: Any citizen who is or has been an Income Tax payer under the Income Tax Act is NOT eligible to join APY (rule effective from October 1, 2022).
+
+4. CONTRIBUTION EXAMPLES (MONTHLY PREMIUM)
+For an entry age of 18 years:
+- For INR 1,000 monthly pension: Monthly contribution is INR 42.
+- For INR 5,000 monthly pension: Monthly contribution is INR 210.
+For an entry age of 30 years:
+- For INR 1,000 monthly pension: Monthly contribution is INR 116.
+- For INR 5,000 monthly pension: Monthly contribution is INR 577.
+For an entry age of 40 years:
+- For INR 1,000 monthly pension: Monthly contribution is INR 291.
+- For INR 5,000 monthly pension: Monthly contribution is INR 1,454.
+
+5. ENROLLMENT PROCEDURE
+- Auto-Debit Mode: Visit the bank or post office branch where you have a savings account. Fill the APY registration form, choose the desired pension tier (INR 1,000 - 5,000), and link Aadhaar.
+- Online Enrollment: Available through NetBanking or mobile banking apps of all major banks.
+- Contribution Frequency: Monthly, Quarterly, or Half-Yearly auto-debit.
+
+6. CONTACT & GRIEVANCE
+- PFRDA Toll-Free Helpline: 1800-110-069
+- CRA Helpline (NSDL/Protean): 1800-222-080
+- APY Portal: https://www.npscra.nsdl.co.in or https://www.pfrda.org.in

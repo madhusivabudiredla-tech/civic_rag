@@ -1,0 +1,43 @@
+TITLE: Pradhan Mantri Awas Yojana - Gramin (PMAY-G)
+MINISTRY: Ministry of Rural Development, Government of India
+CATEGORY: Housing & Infrastructure
+
+GOVERNMENT OF INDIA - MINISTRY OF RURAL DEVELOPMENT
+OPERATIONAL GUIDELINES: PRADHAN MANTRI AWAS YOJANA - GRAMIN (PMAY-G)
+
+1. SCHEME OVERVIEW & OBJECTIVE
+Pradhan Mantri Awas Yojana - Gramin (PMAY-G) aims to provide a pucca house with basic amenities (piped drinking water, electricity connection, clean cooking gas under PMUY, and toilet facility under Swachh Bharat Mission) to all houseless households and families living in kutcha and dilapidated houses in rural areas.
+
+2. FINANCIAL ASSISTANCE DETAILS
+- Plain Areas: Unit assistance of INR 1,20,000 (1.20 Lakh) per house.
+- Hilly States, Difficult Areas, and IAP/LWE Districts: Unit assistance of INR 130,000 (1.30 Lakh) per house (covers Himalayan states, North Eastern states, UTs of J&K and Ladakh, and Integrated Action Plan districts).
+- Additional Supplementary Benefits:
+  * Unskilled labour wages of 90 to 95 person-days under MGNREGS (approx. INR 25,000).
+  * Financial assistance of INR 12,000 for toilet construction via Swachh Bharat Mission - Gramin (SBM-G).
+  * Total effective benefit per rural household: up to INR 1,60,000+.
+- House Design: Minimum carpet area of 25 sq. metres including a dedicated hygienic cooking space.
+
+3. ELIGIBILITY CRITERIA & BENEFICIARY SELECTION
+- Identification based on the SECC 2011 Permanent Wait List (PWL) and Awaas+ survey.
+- Priority given to:
+  * Houseless rural families.
+  * Families living in zero, one, or two-room houses with kutcha wall and kutcha roof.
+  * Vulnerable tribal groups (PVTG), SC/ST households, widows, and families of defense personnel killed in action.
+  * Physically challenged persons and destitute persons.
+
+4. EXCLUSIONS (WHO CANNOT APPLY)
+- Households owning motorized two/three/four wheelers, tractors, or mechanized agricultural equipment.
+- Households having members who are regular Government employees or drawing pensions.
+- Households with any family member paying income tax or professional tax.
+- Households owning 2.5 acres or more of irrigated land with at least one irrigation equipment or 5 acres of unirrigated land.
+- Households with a monthly income exceeding INR 15,000.
+
+5. APPLICATION AND RELEASE OF FUNDS
+- Selection is routed through Gram Sabha validation.
+- Direct registration via AwaasApp by local Block Development Officers (BDO) and Gram Panchayat functionaries.
+- Geotagged Fund Releases: Financial installments are credited directly to the beneficiary's bank account in 3 to 4 installments linked to physical construction stages (Plinth, Lintel, Roof, and Completion) validated via geo-tagged photographs.
+
+6. HELPLINE AND CONTACT DETAILS
+- PMAY-G Toll-Free Numbers: 1800-11-6446, 1800-11-3377
+- Support Email: support-pmayg@gov.in
+- Official Portal: https://pmayg.nic.in

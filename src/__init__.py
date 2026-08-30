@@ -1,0 +1,13 @@
+import sys
+from pathlib import Path
+
+# Ensure project root is on sys.path
+_ROOT = str(Path(__file__).resolve().parent.parent)
+if _ROOT not in sys.path:
+    sys.path.insert(0, _ROOT)
+
+"""
+Civic-Connect: A Multilingual RAG-Based AI Assistant for Public Welfare Schemes.
+"""
+__version__ = "1.0.0"
+

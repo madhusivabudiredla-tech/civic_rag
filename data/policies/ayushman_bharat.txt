@@ -1,0 +1,51 @@
+TITLE: Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB PM-JAY)
+MINISTRY: Ministry of Health and Family Welfare / National Health Authority (NHA)
+CATEGORY: Healthcare & Sanitation
+
+GOVERNMENT OF INDIA - NATIONAL HEALTH AUTHORITY
+OPERATIONAL GUIDELINES: AYUSHMAN BHARAT PRADHAN MANTRI JAN AROGYA YOJANA (AB PM-JAY)
+
+1. SCHEME OVERVIEW & OBJECTIVE
+Ayushman Bharat PM-JAY is the world's largest government-funded health assurance scheme. It aims to provide secondary and tertiary care hospitalization coverage to vulnerable and low-income families, shielding them from catastrophic health expenditures that push millions into poverty.
+
+2. HEALTH COVERAGE AND BENEFIT ENTITLEMENT
+- Cover Amount: Cashless and paperless health insurance cover of up to INR 5,00,000 (5 Lakhs) per family per year.
+- Family Cap: No restriction on family size, age, or gender. All eligible family members are covered.
+- Pre-existing Conditions: All pre-existing diseases are covered from Day 1 of enrollment.
+- Scope of Coverage:
+  * Over 1,949 medical and surgical procedures across 27 specialties (oncology, cardiology, neurosurgery, orthopedics, etc.).
+  * Medical examination, treatment, and consultation.
+  * Pre-hospitalization expenses (up to 3 days) and post-hospitalization expenses (up to 15 days including diagnostics and medicines).
+  * Intensive and non-intensive care services, medical implantation, and room charges.
+
+3. ELIGIBILITY & TARGET POPULATION
+- Beneficiary identification is based on Socio-Economic Caste Census (SECC 2011) deprivation criteria in rural and occupational criteria in urban areas.
+- Rural Criteria (D1 to D7 categories):
+  * Families living in one room with kuccha walls and kuccha roof (D1).
+  * Families with no adult member aged 16 to 59 (D2).
+  * Female-headed households with no adult male member aged 16 to 59 (D3).
+  * Families having disabled members and no able-bodied adult member (D4).
+  * SC/ST households (D5).
+  * Landless households deriving a major part of their income from manual casual labour (D7).
+- Urban Criteria: 11 defined occupational categories (e.g., ragpickers, domestic workers, street vendors, construction workers, transport workers, sanitation workers, mechanics, tailors).
+- Universal Expansion: Senior citizens aged 70 years and above across India are now eligible for up to INR 5 Lakh dedicated top-up coverage regardless of family income (Ayushman Vay Vandana).
+
+4. HOW TO ACCESS CARE & GET THE AYUSHMAN CARD
+- Checking Eligibility: Visit https://beneficiary.nha.gov.in or download the Ayushman App and log in using Aadhaar or Ration Card number.
+- Card Generation:
+  1. Complete e-KYC using Aadhaar OTP, Iris scan, or Facial Recognition.
+  2. Download the digital Ayushman Card (PVC Golden Card).
+- Hospital Admission:
+  * Visit any empaneled public or private hospital (EHCP) nationwide.
+  * Approach the 'Ayushman Mitra' desk at the hospital.
+  * Present the Ayushman Card or Aadhaar number for seamless cashless admission.
+
+5. EXCLUSIONS AND FRAUD CONTROL
+- Households owning motorized 2/3/4 wheelers, mechanized fishing boats, or motorized agricultural equipment.
+- Households with government employees or paying income/professional taxes.
+- Unauthorized charging by empaneled hospitals is strictly penalised with immediate de-empanelment.
+
+6. HELPLINE & GRIEVANCE ESCALATION
+- National Toll-Free Helpline: 14555 or 1800-111-565 (Available 24x7 in multiple Indian languages)
+- Grievance Portal: https://grievance.pmjay.gov.in
+- NHA Helpdesk: Central Grievance Redressal Management System (CGRMS).

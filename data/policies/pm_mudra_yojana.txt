@@ -1,0 +1,42 @@
+TITLE: Pradhan Mantri Mudra Yojana (PMMY) - Micro-Loans Scheme
+MINISTRY: Ministry of Finance, Department of Financial Services
+CATEGORY: Financial Inclusion & Micro-Loans
+
+GOVERNMENT OF INDIA - DEPARTMENT OF FINANCIAL SERVICES
+OPERATIONAL POLICY: PRADHAN MANTRI MUDRA YOJANA (PMMY)
+
+1. SCHEME OVERVIEW & OBJECTIVE
+Pradhan Mantri MUDRA (Micro Units Development & Refinance Agency) Yojana provides collateral-free institutional credit up to INR 20 Lakhs (enhanced from INR 10 Lakhs in Union Budget) to non-corporate, non-farm micro and small enterprises. It aims to 'fund the unfunded' and spur self-employment in manufacturing, processing, trading, and services.
+
+2. LOAN CATEGORIES & TIERS
+MUDRA loans are structured into four progressive stages reflecting the funding requirements of the enterprise:
+1. SHISHU: Loans up to INR 50,000 (Designed for startups, micro-vendors, roadside artisans, and new micro-ventures).
+2. KISHORE: Loans above INR 50,000 and up to INR 5,00,000 (Designed for established micro-enterprises looking to purchase machinery, equipment, raw material, or stock).
+3. TARUN: Loans above INR 5,00,000 and up to INR 10,00,000 (For expanding businesses needing capital).
+4. TARUN PLUS: Loans from INR 10,00,000 up to INR 20,00,000 for entrepreneurs who have successfully repaid previous Tarun loans under the Credit Guarantee Fund for Micro Units (CGFMU).
+
+3. KEY FEATURES & ADVANTAGES
+- Zero Collateral: No collateral security or third-party guarantee is required for any MUDRA loan.
+- Zero Processing Fee: No processing fees or upfront charges for Shishu and Kishore category loans.
+- Repayment Tenor: Flexible repayment tenure ranging from 3 to 5 years (can extend up to 7 years based on cash flow).
+- MUDRA Card: Beneficiaries are issued a RuPay debit card with an approved cash credit limit for working capital management and anytime ATM withdrawals.
+
+4. ELIGIBILITY CRITERIA
+- Any Indian citizen who has a viable business plan for a non-farm income-generating activity in manufacturing, trading, or service sectors.
+- Activities covered: Food processing units, handicraft artisans, repair shops, garment shops, transport operators (auto, taxi, e-rickshaws, small goods vehicles), salon and beauty parlors, dry cleaners, tuition centers, agricultural allied activities (poultry, dairy, beekeeping, fishery).
+- Applicant must not be a defaulter to any bank or financial institution and must have a clean credit track record.
+
+5. APPLICATION PROCESS
+- Online Application: Apply through the unified portal 'Udyamimitra' (https://www.udyamimitra.in) or 'JanSamarth' portal (https://www.jansamarth.in).
+- Offline Application: Directly approach any Public Sector Bank, Private Commercial Bank, Regional Rural Bank (RRB), Small Finance Bank (SFB), or Micro Finance Institution (MFI).
+- Required Documents:
+  1. Identity Proof (Aadhaar, PAN, Voter ID, Driving License).
+  2. Proof of Residence (Electricity bill, Ration card, Aadhaar).
+  3. Business Registration / Trade License / Udyam Registration (for Kishore/Tarun).
+  4. Quotation of machinery/items to be purchased.
+  5. Last 6 months bank statement.
+  6. Passport size photographs.
+
+6. HELPLINE NUMBERS
+- National Toll-Free MUDRA Helpline: 1800-180-1111 / 1800-11-0001
+- Official Website: https://www.mudra.org.in

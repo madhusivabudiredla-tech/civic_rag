@@ -1,0 +1,35 @@
+{
+  "total_samples": 2,
+  "avg_faithfulness": 0.8326,
+  "avg_relevance": 0.7125,
+  "avg_latency_ms": 7021.0,
+  "routing_accuracy_pct": 100.0,
+  "detailed_results": [
+    {
+      "id": 1,
+      "scheme": "PM-KISAN",
+      "question": "What is the annual financial benefit provided to farmers under PM-KISAN?",
+      "ground_truth": "Under PM-KISAN, eligible landholding farmer families receive INR 6,000 per annum paid in three equal installments of INR 2,000 each every four months directly into their bank accounts via DBT.",
+      "generated_answer": "### 📋 Information Retrieved from Official Policy Guidelines\n\n[Source: Pm Kisan | Category: Public Welfare]\nPradhan Mantri Kisan Samman Nidhi (PM-KISAN)\nMinistry: Ministry of Agriculture and Farmers Welfare, Government of India | Category: Agriculture & Rural\nDevelopment\nGOVERNMENT OF INDIA - MINISTRY OF AGRICULTURE & FARMERS WELFARE\nOPERATIONAL GUIDELINES: PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN)\n1. SCHEME OVERVIEW & OBJECTIVE\nThe Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) is a Central Sector Scheme with 100% funding from the Government of\nIndia. The primary objective is to supplement the financial needs of all landholding farmers' families in procuring various inputs\nrelated to agriculture and allied activities, as well as domestic needs. It aims to protect farmers from the clutches of informal\nmoneylenders and ensure continuity in farm operations.\n2. FINANCIAL BENEFIT & DISBURSEMENT\n- Benefit Amount: Direct financial benefit of INR 6,000 per annum per eligible farmer family.\n- Disbursement Mode: Payable in three equal four-monthly installments of INR 2,000 each.\n\n---\n\n[Source: Pm Kisan | Category: Public Welfare]\n- Benefit Amount: Direct financial benefit of INR 6,000 per annum per eligible farmer family.\n- Disbursement Mode: Payable in three equal four-monthly installments of INR 2,000 each.\n- Transfer Mechanism: Direct Benefit Transfer (DBT) directly into the Aadhaar-seeded bank accounts of beneficiaries via the Public\nFinancia\n\n---\n💡 *Note: Generated via Local Grounded Engine (Offline Fallback Layer).* For full online multi-turn conversational responses, configure `GOOGLE_API_KEY` or `GROQ_API_KEY`.",
+      "model_used": "Google Gemini (gemini-1.5-flash)",
+      "fallback_triggered": false,
+      "faithfulness": 0.819,
+      "answer_relevance": 0.725,
+      "latency_ms": 13458,
+      "intent_classified": "POLICY_QUERY"
+    },
+    {
+      "id": 2,
+      "scheme": "PM-KISAN",
+      "question": "How many installments is the PM-KISAN amount divided into?",
+      "ground_truth": "The financial assistance is divided into 3 equal four-monthly installments of INR 2,000 each.",
+      "generated_answer": "### 📋 Information Retrieved from Official Policy Guidelines\n\n[Source: Pm Kisan | Category: Public Welfare]\nPradhan Mantri Kisan Samman Nidhi (PM-KISAN)\nMinistry: Ministry of Agriculture and Farmers Welfare, Government of India | Category: Agriculture & Rural\nDevelopment\nGOVERNMENT OF INDIA - MINISTRY OF AGRICULTURE & FARMERS WELFARE\nOPERATIONAL GUIDELINES: PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN)\n1. SCHEME OVERVIEW & OBJECTIVE\nThe Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) is a Central Sector Scheme with 100% funding from the Government of\nIndia. The primary objective is to supplement the financial needs of all landholding farmers' families in procuring various inputs\nrelated to agriculture and allied activities, as well as domestic needs. It aims to protect farmers from the clutches of informal\nmoneylenders and ensure continuity in farm operations.\n2. FINANCIAL BENEFIT & DISBURSEMENT\n- Benefit Amount: Direct financial benefit of INR 6,000 per annum per eligible farmer family.\n- Disbursement Mode: Payable in three equal four-monthly installments of INR 2,000 each.\n\n---\n\n[Source: Pm Mudra Yojana | Category: Public Welfare]\nPradhan Mantri Mudra Yojana (PMMY) - Micro-Loans Scheme\nMinistry: Ministry of Finance, Department of Financial Services | Category: Financial Inclusion & Micro-Loans\nGOVERNMENT OF INDIA - DEPARTMENT OF FINANCIAL SERVICES\nOPERATIONAL POLICY: PRADHAN MANTRI MUDRA YOJANA (PMMY)\n1. SCHEME OVERVIEW & OBJECTIVE\nPradhan \n\n---\n💡 *Note: Generated via Local Grounded Engine (Offline Fallback Layer).* For full online multi-turn conversational responses, configure `GOOGLE_API_KEY` or `GROQ_API_KEY`.",
+      "model_used": "Google Gemini (gemini-1.5-flash)",
+      "fallback_triggered": false,
+      "faithfulness": 0.846,
+      "answer_relevance": 0.7,
+      "latency_ms": 584,
+      "intent_classified": "POLICY_QUERY"
+    }
+  ]
+}

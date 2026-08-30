@@ -1,0 +1,47 @@
+TITLE: National Post-Matric Scholarship Scheme for Higher Education
+MINISTRY: Ministry of Social Justice & Empowerment / Ministry of Tribal Affairs / Ministry of Minority Affairs
+CATEGORY: Education & Scholarships
+
+GOVERNMENT OF INDIA - MINISTRY OF SOCIAL JUSTICE & EMPOWERMENT
+CENTRAL SCHOLARSHIP SCHEME: POST-MATRIC SCHOLARSHIPS FOR SC/ST/OBC/EBC STUDENTS
+
+1. SCHEME OVERVIEW & OBJECTIVE
+The Post-Matric Scholarship Scheme is a Centrally Sponsored Scheme implemented through State Governments and UT Administrations. The scheme provides financial assistance to students belonging to Scheduled Castes (SC), Scheduled Tribes (ST), Other Backward Classes (OBC), and Economically Backward Classes (EBC) pursuing post-matriculation or post-secondary education to complete their higher education without financial distress.
+
+2. SCHOLARSHIP COMPONENTS & FINANCIAL BENEFIT
+The scholarship covers the complete educational expenditure through Direct Benefit Transfer (DBT):
+- Compulsory Non-Refundable Course Fees: Tuition fees, library fees, exam fees, and lab charges charged by recognized government/private colleges and universities are reimbursed 100%.
+- Monthly Maintenance Allowance:
+  * Group 1 (Medical, Engineering, Management, Postgraduate Professional degrees): Up to INR 1,200/month for day scholars and INR 13,500/year for hostellers.
+  * Group 2 (Professional Degree/Diploma, Pharmacy, Nursing, Law): Up to INR 820/month for day scholars and INR 9,500/year for hostellers.
+  * Group 3 (Undergraduate and General Courses B.A./B.Sc/B.Com): Up to INR 570/month for day scholars and INR 6,000/year for hostellers.
+  * Group 4 (Class 11 & 12, ITI, Polytechnic): Up to INR 380/month for day scholars and INR 4,000/year for hostellers.
+- Additional Allowances: Special allowances for visually challenged and differently-abled students (reader allowance, escort allowance, study tour charges).
+
+3. ELIGIBILITY CRITERIA
+- Nationality: Must be a citizen of India.
+- Category: Must belong to SC, ST, OBC, EBC, or DNT communities.
+- Academic Requirement: Must have passed matriculation (Class 10th) or secondary examination from a recognized Board/University.
+- Family Income Ceiling:
+  * For SC / ST candidates: Total annual family income from all sources must not exceed INR 2,50,000 (2.5 Lakhs) per annum.
+  * For OBC / EBC candidates: Total annual family income must not exceed INR 1,50,000 to INR 2,50,000 per annum depending on state guidelines.
+- Condition: Student must not be receiving any other government scholarship or stipend simultaneously for the same course.
+
+4. APPLICATION PROCESS VIA NATIONAL SCHOLARSHIP PORTAL (NSP)
+- Portal: All applications are routed through the unified National Scholarship Portal (https://scholarships.gov.in).
+- Application Steps:
+  1. Student registers on NSP with Aadhaar number and generates a One-Time Registration (OTR) ID.
+  2. Fill the Post-Matric Scholarship Application Form and upload required certificates.
+  3. Verification: Level 1 verification by the College/Institute Nodal Officer (INO), followed by Level 2 verification by District Nodal Officer (DNO).
+  4. Direct Benefit Transfer: Funds disbursed via Aadhaar Payment Bridge (APB) directly to student's bank account.
+- Mandatory Documents:
+  * Community / Caste Certificate issued by competent revenue authority.
+  * Income Certificate for the current financial year.
+  * Class 10th Marksheet and Previous Exam Marksheet.
+  * Fee Receipt of current course admission.
+  * Aadhaar Card linked with active bank account.
+
+5. HELPLINE & ESCALATION
+- NSP National Helpdesk: 0120-6619540
+- Support Email: helpdesk@nsp.gov.in
+- Official Portal: https://scholarships.gov.in

@@ -1,0 +1,48 @@
+TITLE: Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)
+MINISTRY: Ministry of Agriculture and Farmers Welfare, Government of India
+CATEGORY: Agriculture & Rural Development
+
+GOVERNMENT OF INDIA - MINISTRY OF AGRICULTURE & FARMERS WELFARE
+OPERATIONAL GUIDELINES: PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN)
+
+1. SCHEME OVERVIEW & OBJECTIVE
+The Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) is a Central Sector Scheme with 100% funding from the Government of India. The primary objective is to supplement the financial needs of all landholding farmers' families in procuring various inputs related to agriculture and allied activities, as well as domestic needs. It aims to protect farmers from the clutches of informal moneylenders and ensure continuity in farm operations.
+
+2. FINANCIAL BENEFIT & DISBURSEMENT
+- Benefit Amount: Direct financial benefit of INR 6,000 per annum per eligible farmer family.
+- Disbursement Mode: Payable in three equal four-monthly installments of INR 2,000 each.
+- Transfer Mechanism: Direct Benefit Transfer (DBT) directly into the Aadhaar-seeded bank accounts of beneficiaries via the Public Financial Management System (PFMS).
+- Installment Periods: Period 1 (April to July), Period 2 (August to November), Period 3 (December to March).
+
+3. ELIGIBILITY CRITERIA
+- All landholding farmer families having cultivable landholding in their names as per the state land records are eligible.
+- A 'Farmer Family' is defined as a family consisting of husband, wife, and minor children.
+- Mandatory Requirement: Aadhaar number linkage with the bank account and completion of e-KYC on the PM-KISAN portal or through OTP / Biometric verification at Common Service Centres (CSCs).
+- Mandatory Requirement: Land record authentication (Bhulekh / Khatauni linkage) with state land databases.
+
+4. EXCLUSION CRITERIA (WHO IS NOT ELIGIBLE)
+The following categories of beneficiaries of higher economic status are strictly excluded:
+a) All Institutional Landholders.
+b) Farmer families in which one or more of its members belong to the following categories:
+   - Former and present holders of constitutional posts.
+   - Former and present Ministers/State Ministers, MPs, MLAs, MLCs, Mayors of Municipal Corporations, Chairpersons of District Panchayats.
+   - All serving or retired officers and employees of Central/State Government Ministries/Offices/Departments and their field units, Central or State PSEs, Attached offices/Autonomous Institutions under Govt, as well as regular employees of Local Bodies (Excluding Multi-Tasking Staff / Class IV / Group D employees).
+   - All superannuated/retired pensioners whose monthly pension is INR 10,000 or more (excluding Group D / Class IV employees).
+   - All persons who paid Income Tax in the last assessment year.
+   - Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with professional bodies and carrying out practice.
+
+5. REGISTRATION AND APPLICATION PROCEDURE
+- Online Registration: Farmers can register through the official portal (https://pmkisan.gov.in) under the 'Farmers Corner' by selecting 'New Farmer Registration'.
+- Mobile App: Registration available via the PMKISAN Mobile App using facial recognition e-KYC.
+- Offline Registration: Farmers can visit nearest Common Service Centres (CSCs) or State Nodal Officers (Agriculture Department).
+- Mandatory Documents:
+  1. Aadhaar Card
+  2. Land Ownership Documents (RoR / Khasra / Khatauni copy)
+  3. Active Bank Account details (IFSC Code and Account Number linked with Aadhaar)
+  4. Mobile Number linked with Aadhaar for OTP verification.
+
+6. GRIEVANCE REDRESSAL AND HELPLINES
+- PM-KISAN Toll-Free Helpline: 155261 / 1800115526
+- Direct Contact Number: 011-23381092, 011-23382401
+- Email Support: pmkisan-ict@gov.in
+- Online Query: Lodge issues via the 'Helpdesk' tab on pmkisan.gov.in.
